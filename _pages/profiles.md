@@ -30,8 +30,6 @@ I supervise PhDs in the (broad) area of <b>networks</b> and <b>systems</b>. Most
 
 ### Graduate students
 
-- Osman Bugra Dagli (2026-), accelerating Media-over-Quic relay processing using advanced kernel features
-- Alessandro Costantini (2026-), SRv6 for the cloud
 - [Riccardo Polelli](https://pole11.github.io/) (2026-), open-source MRC modules
 - [Mandal Amiri](https://mohammadaliamiri1379.github.io/my-website/) (2026-), enabling XDP to program NIC-resident offloads
 
@@ -59,6 +57,8 @@ I supervise PhDs in the (broad) area of <b>networks</b> and <b>systems</b>. Most
 
 ### Graduate students
 
+- Osman Bugra Dagli (thesis defended December 2026)
+- Alessandro Costantini (thesis defended December 2026)
 - Francesco Tranquillo (thesis defended April 2025)
 - Marco Molè (thesis defended April 2025)
 - Stefano Bordeianu (thesis defended April 2025)
