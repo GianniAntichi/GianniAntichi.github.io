@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Mandal Amiri joins our group to do his final year project on <i>enabling XDP to program NIC-resident offloads</i>.
+[Mandal Amiri](https://mohammadaliamiri1379.github.io/my-website/) joins our group to do his final year project on <i>enabling XDP to program NIC-resident offloads</i>.
