@@ -33,6 +33,10 @@ I supervise PhDs in the (broad) area of <b>networks</b> and <b>systems</b>. Most
 - [Riccardo Polelli](https://pole11.github.io/) (2026-), open-source MRC modules
 - [Mandal Amiri](https://mohammadaliamiri1379.github.io/my-website/) (2026-), enabling XDP to program NIC-resident offloads
 
+### Research visitors
+
+- Mingxin Li (2026-2027), Nanjing University, China
+
 <hr>
 
 <div class="past-members" markdown="1">
